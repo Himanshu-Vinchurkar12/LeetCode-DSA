@@ -1,0 +1,10 @@
+{
+  "two-sum": {
+    "title": "Two Sum",
+    "number": "1",
+    "difficulty": "Easy",
+    "paths": {
+      "Hashing": "Hashing/0001-two-sum/Solution.java"
+    }
+  }
+}
