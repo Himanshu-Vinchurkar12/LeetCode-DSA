@@ -30,5 +30,13 @@
     "paths": {
       "Two-Pointers": "Two-Pointers/0125-valid-palindrome/Solution.java"
     }
+  },
+  "sort-colors": {
+    "title": "Sort Colors",
+    "number": "75",
+    "difficulty": "Medium",
+    "paths": {
+      "Two-Pointers": "Two-Pointers/0075-sort-colors/Solution.java"
+    }
   }
 }
