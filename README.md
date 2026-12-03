@@ -3,21 +3,22 @@
 <!-- DSA-SYNC:START -->
 # LeetCode DSA Progress
 
-**Unique problems solved: 2**
+**Unique problems solved: 3**
 
 | Easy | Medium | Hard |
 |---:|---:|---:|
-| 1 | 1 | 0 |
+| 2 | 1 | 0 |
 
 ## Algorithms
 
 | Category | Problems |
 |---|---:|
 | Hashing | 1 |
-| Two-Pointers | 1 |
+| Two-Pointers | 2 |
 
 ## Solutions
 
 - 1. Two Sum (Easy): [Hashing](Hashing/0001-two-sum/Solution.java)
 - 11. Container With Most Water (Medium): [Two-Pointers](Two-Pointers/0011-container-with-most-water/Solution.java)
+- 26. Remove Duplicates from Sorted Array (Easy): [Two-Pointers](Two-Pointers/0026-remove-duplicates-from-sorted-array/Solution.java)
 <!-- DSA-SYNC:END -->
