@@ -22,5 +22,13 @@
     "paths": {
       "Two-Pointers": "Two-Pointers/0026-remove-duplicates-from-sorted-array/Solution.java"
     }
+  },
+  "valid-palindrome": {
+    "title": "Valid Palindrome",
+    "number": "125",
+    "difficulty": "Easy",
+    "paths": {
+      "Two-Pointers": "Two-Pointers/0125-valid-palindrome/Solution.java"
+    }
   }
 }
