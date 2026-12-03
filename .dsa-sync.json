@@ -14,5 +14,13 @@
     "paths": {
       "Two-Pointers": "Two-Pointers/0011-container-with-most-water/Solution.java"
     }
+  },
+  "remove-duplicates-from-sorted-array": {
+    "title": "Remove Duplicates from Sorted Array",
+    "number": "26",
+    "difficulty": "Easy",
+    "paths": {
+      "Two-Pointers": "Two-Pointers/0026-remove-duplicates-from-sorted-array/Solution.java"
+    }
   }
 }
