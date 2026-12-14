@@ -38,5 +38,13 @@
     "paths": {
       "Two-Pointers": "Two-Pointers/0075-sort-colors/Solution.java"
     }
+  },
+  "merge-sorted-array": {
+    "title": "Merge Sorted Array",
+    "number": "88",
+    "difficulty": "Easy",
+    "paths": {
+      "Two-Pointers": "Two-Pointers/0088-merge-sorted-array/Solution.java"
+    }
   }
 }
