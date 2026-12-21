@@ -46,5 +46,13 @@
     "paths": {
       "Two-Pointers": "Two-Pointers/0088-merge-sorted-array/Solution.java"
     }
+  },
+  "next-permutation": {
+    "title": "Next Permutation",
+    "number": "31",
+    "difficulty": "Medium",
+    "paths": {
+      "Two-Pointers": "Two-Pointers/0031-next-permutation/Solution.java"
+    }
   }
 }
