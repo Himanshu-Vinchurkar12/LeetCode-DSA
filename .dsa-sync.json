@@ -62,5 +62,13 @@
     "paths": {
       "Hashing": "Hashing/0217-contains-duplicate/Solution.java"
     }
+  },
+  "valid-anagram": {
+    "title": "Valid Anagram",
+    "number": "242",
+    "difficulty": "Easy",
+    "paths": {
+      "Hashing": "Hashing/0242-valid-anagram/Solution.java"
+    }
   }
 }
