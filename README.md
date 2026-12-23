@@ -3,17 +3,17 @@
 <!-- DSA-SYNC:START -->
 # LeetCode DSA Progress
 
-**Unique problems solved: 8**
+**Unique problems solved: 9**
 
 | Easy | Medium | Hard |
 |---:|---:|---:|
-| 5 | 3 | 0 |
+| 6 | 3 | 0 |
 
 ## Algorithms
 
 | Category | Problems |
 |---|---:|
-| Hashing | 2 |
+| Hashing | 3 |
 | Two-Pointers | 6 |
 
 ## Solutions
@@ -26,4 +26,5 @@
 - 88. Merge Sorted Array (Easy): [Two-Pointers](Two-Pointers/0088-merge-sorted-array/Solution.java)
 - 125. Valid Palindrome (Easy): [Two-Pointers](Two-Pointers/0125-valid-palindrome/Solution.java)
 - 217. Contains Duplicate (Easy): [Hashing](Hashing/0217-contains-duplicate/Solution.java)
+- 242. Valid Anagram (Easy): [Hashing](Hashing/0242-valid-anagram/Solution.java)
 <!-- DSA-SYNC:END -->
