@@ -54,5 +54,13 @@
     "paths": {
       "Two-Pointers": "Two-Pointers/0031-next-permutation/Solution.java"
     }
+  },
+  "contains-duplicate": {
+    "title": "Contains Duplicate",
+    "number": "217",
+    "difficulty": "Easy",
+    "paths": {
+      "Hashing": "Hashing/0217-contains-duplicate/Solution.java"
+    }
   }
 }
