@@ -78,5 +78,13 @@
     "paths": {
       "Hashing": "Hashing/0049-group-anagrams/Solution.java"
     }
+  },
+  "3sum": {
+    "title": "3Sum",
+    "number": "15",
+    "difficulty": "Medium",
+    "paths": {
+      "Two-Pointers": "Two-Pointers/0015-3sum/Solution.java"
+    }
   }
 }
