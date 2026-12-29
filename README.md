@@ -3,17 +3,17 @@
 <!-- DSA-SYNC:START -->
 # LeetCode DSA Progress
 
-**Unique problems solved: 9**
+**Unique problems solved: 10**
 
 | Easy | Medium | Hard |
 |---:|---:|---:|
-| 6 | 3 | 0 |
+| 6 | 4 | 0 |
 
 ## Algorithms
 
 | Category | Problems |
 |---|---:|
-| Hashing | 3 |
+| Hashing | 4 |
 | Two-Pointers | 6 |
 
 ## Solutions
@@ -22,6 +22,7 @@
 - 11. Container With Most Water (Medium): [Two-Pointers](Two-Pointers/0011-container-with-most-water/Solution.java)
 - 26. Remove Duplicates from Sorted Array (Easy): [Two-Pointers](Two-Pointers/0026-remove-duplicates-from-sorted-array/Solution.java)
 - 31. Next Permutation (Medium): [Two-Pointers](Two-Pointers/0031-next-permutation/Solution.java)
+- 49. Group Anagrams (Medium): [Hashing](Hashing/0049-group-anagrams/Solution.java)
 - 75. Sort Colors (Medium): [Two-Pointers](Two-Pointers/0075-sort-colors/Solution.java)
 - 88. Merge Sorted Array (Easy): [Two-Pointers](Two-Pointers/0088-merge-sorted-array/Solution.java)
 - 125. Valid Palindrome (Easy): [Two-Pointers](Two-Pointers/0125-valid-palindrome/Solution.java)
