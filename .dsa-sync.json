@@ -70,5 +70,13 @@
     "paths": {
       "Hashing": "Hashing/0242-valid-anagram/Solution.java"
     }
+  },
+  "group-anagrams": {
+    "title": "Group Anagrams",
+    "number": "49",
+    "difficulty": "Medium",
+    "paths": {
+      "Hashing": "Hashing/0049-group-anagrams/Solution.java"
+    }
   }
 }
