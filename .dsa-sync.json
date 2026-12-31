@@ -86,5 +86,13 @@
     "paths": {
       "Two-Pointers": "Two-Pointers/0015-3sum/Solution.java"
     }
+  },
+  "majority-element": {
+    "title": "Majority Element",
+    "number": "169",
+    "difficulty": "Easy",
+    "paths": {
+      "Hashing": "Hashing/0169-majority-element/Solution.java"
+    }
   }
 }
