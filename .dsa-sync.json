@@ -94,5 +94,13 @@
     "paths": {
       "Hashing": "Hashing/0169-majority-element/Solution.java"
     }
+  },
+  "majority-element-ii": {
+    "title": "Majority Element II",
+    "number": "229",
+    "difficulty": "Medium",
+    "paths": {
+      "Hashing": "Hashing/0229-majority-element-ii/Solution.java"
+    }
   }
 }
